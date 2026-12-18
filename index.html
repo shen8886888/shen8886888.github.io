@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的个人主页</title>
+<style>
+#album {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: 0.5s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+body{margin:0;background:#fff9ee;color:#203b35;font:17px/1.7 system-ui,sans-serif;transition:.35s}
+body.dark{background:#142e30;color:#fff5da}
+main{width:min(90%,980px);margin:auto}
+header,section{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{padding:24px 0;border-bottom:1px solid}
+button{background:transparent;color:inherit;border:1px solid;border-radius:30px;padding:9px 18px;cursor:pointer;font:inherit}
+section{padding:8vh 0}
+h1{
+    color: red;
+    font-size: clamp(38px,6vw,74px);
+    line-height: 1.2;
+    margin: 16px 0;
+}small{letter-spacing:3px;font-weight:bold}
+svg{width:44%;border-radius:240px 240px 16px 16px}
+circle{animation:rise 2s ease-out}
+@keyframes rise{from{transform:translateY(90px)}}
+.dark circle{fill:#fff5ce}
+.dark svg{background:#345068}
+svg{background:#ffdba8}
+footer{border-top:1px solid;padding:20px 0}
+@media(max-width:720px){section{flex-direction:column;align-items:start;padding:32px 0}svg{width:100%;max-height:340px}}
+@media(prefers-reduced-motion:reduce){circle{animation:none}}
+img {
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+img:hover {
+    transform: scale(1.2) rotate(15deg);
+    box-shadow: 0 0 25px blue;
+}
+body {
+    background: linear-gradient(
+        120deg,
+        #a1c4fd,
+        #c2e9fb,
+        #e0c3fc,
+        #fbc2eb
+    );
+    background-size: 400% 400%;
+    animation: colorful 5s ease infinite;      
+    min-height: 100vh;
+}
+
+@keyframes colorful {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+section > div {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    padding: 35px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    transition: transform 0.4s;
+}
+
+section > div:hover {
+    transform: translateY(-20px);
+}
+
+section > div img {
+    display: block;
+    margin: 20px auto;
+}
+header {
+    flex-wrap: wrap;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff477e;
+    transform: translateY(-3px);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
+<main>
+<header id="home">
+    <b>✳ 小申の小站</b>
+
+    <nav>
+        <a href="#home">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#album">我的相册</a>
+        <a href="#contact">联系我</a>
+    </nav>
+
+    <button>切换到夜间</button>
+</header>
+<section id="about">
+<div>
+<small>学习日记　/　01</small>
+<!-- 第一课：把下一行的“小林”换成你的昵称 -->
+<img src="photo.png" width="150" style="border-radius:50%;">
+<h1>你好，我是小申</h1>
+<p>我喜欢学习、旅游，也在学着做网站。</p>
+<button onclick="alert('欢迎来到小申的网站！')">
+    点我一下
+</button>
+<p>今天，我做出了自己的第一个网页。</p>
+</div>
+<svg viewBox="0 0 400 440" role="img" aria-label="群山间的太阳和蜿蜒的小路" preserveAspectRatio="xMidYMid slice">
+<circle cx="221" cy="171" r="71" fill="#ff7046"/>
+<path d="M0 208Q87 148 220 246T400 177V440H0" fill="#88ae91"/>
+<path d="M0 310Q115 270 275 213T400 210V440H0" fill="#37796d"/>
+<path d="M0 262Q148 240 400 390V440H0" fill="#163f39"/>
+<path d="M225 287Q328 303 215 346T230 440H80Q35 389 184 346T225 287" fill="#ffda94"/>
+<path d="M95 125q12 -4 20 8q4 -14 18 -15M135 93q9 -3 16 6q3 -10 14 -12" stroke="#203b35" fill="none" stroke-width="3"/>
+</svg>
+</section>
+<article id="album">
+    <h2>📷 我的相册</h2>
+
+    <div class="gallery">
+        <img src="photo.png" alt="旅行头像">
+        <img src="mountain.svg" alt="山间日落">
+    </div>
+</article>
+<footer>✳　下一步，给这个小站取个名字。</footer>
+</main>
+<script>
+const button = document.querySelector('button')
+button.onclick = () => {
+  const dark = document.body.classList.toggle('dark')
+  button.textContent = dark ? '切换到白天' : '切换到夜间'
+}
+</script>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="background:#ffdba8" viewBox="0 0 400 440" role="img" aria-label="群山间的太阳和蜿蜒的小路" preserveAspectRatio="xMidYMid slice">
+<circle cx="221" cy="171" r="71" fill="#ff7046"/>
+<path d="M0 208Q87 148 220 246T400 177V440H0" fill="#88ae91"/>
+<path d="M0 310Q115 270 275 213T400 210V440H0" fill="#37796d"/>
+<path d="M0 262Q148 240 400 390V440H0" fill="#163f39"/>
+<path d="M225 287Q328 303 215 346T230 440H80Q35 389 184 346T225 287" fill="#ffda94"/>
+<path d="M95 125q12 -4 20 8q4 -14 18 -15M135 93q9 -3 16 6q3 -10 14 -12" stroke="#203b35" fill="none" stroke-width="3"/>
+</svg>
